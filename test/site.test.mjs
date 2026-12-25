@@ -47,7 +47,7 @@ test('categories, excluded products and names', () => {
   assert.equal(tidy('גלידה 275גרם(9)'), 'גלידה 275גרם'); assert.equal(tidy('טחינה 1 ק"ג אין חזרות!'), 'טחינה 1 ק"ג');
 });
 test('shop links: only relevant products, no price claim, affiliate only when set', () => {
-  const [ksp, iherb] = shopLinks('סנסודיין משחת שיניים רגישות 75 מ"ל', affiliates); assert.equal(new URL(ksp.url).searchParams.get('search'), 'סנסודיין משחת שיניים רגישות'); assert.equal(new URL(iherb.url).searchParams.get('kw'), 'toothpaste'); assert.equal(iherb.paid, false);
+  const [ksp, iherb] = shopLinks('סנסודיין משחת שיניים רגישות 75 מ"ל', affiliates); assert.equal(new URL(ksp.url).searchParams.get('search'), 'סנסודיין משחת שיניים רגישות'); assert.equal(new URL(iherb.url).searchParams.get('kw'), 'toothpaste'); assert.equal(iherb.paid, Boolean(affiliates.iherb.affiliate));
   assert.deepEqual(shopLinks('תה ירוק', affiliates), []);
   const paid = { ...affiliates, iherb: { ...affiliates.iherb, affiliate: 'rcode=ABC123' }, ksp: { ...affiliates.ksp, enabled: false } }; const l = shopLinks('שמפו', paid); assert.equal(l.length, 1); assert.ok(l[0].paid && l[0].url.includes('rcode=ABC123'));
 });

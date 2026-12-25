@@ -1,6 +1,6 @@
 {
   "ksp": { "enabled": true, "label": "KSP", "url": "https://ksp.co.il/web/cat/", "query": "search", "affiliate": "" },
-  "iherb": { "enabled": true, "label": "iHerb", "url": "https://il.iherb.com/search", "query": "kw", "affiliate": "" },
+  "iherb": { "enabled": true, "label": "iHerb", "url": "https://il.iherb.com/search", "query": "kw", "affiliate": "rcode=QGU3388" },
   "kinds": [
     { "id": "dishwasher", "match": "מדיח|פיניש|finish", "shops": ["ksp"] },
     { "id": "laundry", "match": "כביסה|אריאל|פרסיל|אוקסיג|מסיר כתמים|להסרת כתמים", "shops": ["ksp"] },
