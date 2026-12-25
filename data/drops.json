@@ -1,8 +1,8 @@
 {
- "dataDate": "2026-12-24",
- "checkedAt": "2026-12-25T00:33:34.609Z",
+ "dataDate": "2026-12-25",
+ "checkedAt": "2026-12-25T07:25:33.749Z",
  "chainsChecked": 25,
- "productsChecked": 16369,
+ "productsChecked": 16384,
  "drops": [
   {
    "barcode": "8718951603424",
@@ -18,10 +18,10 @@
    "minQty": 2,
    "payTotal": 26,
    "maxQty": null,
-   "branches": 32,
+   "branches": 31,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:40"
    }
   },
@@ -39,10 +39,10 @@
    "minQty": 1,
    "payTotal": 19.9,
    "maxQty": null,
-   "branches": 22,
+   "branches": 21,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:40"
    }
   },
@@ -52,7 +52,7 @@
    "chain": "טיב טעם",
    "price": 11.9,
    "marketMedian": 24.9,
-   "chains": 12,
+   "chains": 13,
    "dropPct": 52.2,
    "avg30": 24.9,
    "kind": "promo",
@@ -63,7 +63,7 @@
    "branches": 25,
    "chainBranches": 54,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:40"
    }
   },
@@ -75,7 +75,7 @@
    "marketMedian": 25.9,
    "chains": 19,
    "dropPct": 50.2,
-   "avg30": 22.57,
+   "avg30": 22.9,
    "kind": "promo",
    "promoEnds": "2026-12-27",
    "minQty": 1,
@@ -84,8 +84,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -102,10 +102,10 @@
    "minQty": 1,
    "payTotal": 14.9,
    "maxQty": null,
-   "branches": 3,
+   "branches": 4,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "05:00"
    }
   },
@@ -117,17 +117,17 @@
    "marketMedian": 34.9,
    "chains": 14,
    "dropPct": 48.7,
-   "avg30": 35.36,
+   "avg30": 35.37,
    "kind": "promo",
    "promoEnds": "2027-01-01",
    "minQty": 1,
    "payTotal": 17.9,
    "maxQty": null,
-   "branches": 72,
-   "chainBranches": 144,
+   "branches": 73,
+   "chainBranches": 146,
    "file": {
-    "date": "2026-12-24",
-    "time": "09:00"
+    "date": "2026-12-25",
+    "time": "08:00"
    }
   },
   {
@@ -138,7 +138,7 @@
    "marketMedian": 44.9,
    "chains": 22,
    "dropPct": 46.8,
-   "avg30": 33.3,
+   "avg30": 33.2,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 1,
@@ -147,7 +147,7 @@
    "branches": 12,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "08:01"
    }
   },
@@ -159,7 +159,7 @@
    "marketMedian": 36.9,
    "chains": 20,
    "dropPct": 46.1,
-   "avg30": 33.57,
+   "avg30": 33.63,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 1,
@@ -168,7 +168,7 @@
    "branches": 9,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "08:01"
    }
   },
@@ -189,8 +189,8 @@
    "branches": 25,
    "chainBranches": 34,
    "file": {
-    "date": "2026-12-24",
-    "time": "04:06"
+    "date": "2026-12-25",
+    "time": "04:07"
    }
   },
   {
@@ -210,7 +210,7 @@
    "branches": 11,
    "chainBranches": 25,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "06:06"
    }
   },
@@ -231,8 +231,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -249,10 +249,10 @@
    "minQty": 2,
    "payTotal": 28,
    "maxQty": null,
-   "branches": 43,
+   "branches": 42,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:40"
    }
   },
@@ -264,7 +264,7 @@
    "marketMedian": 35.4,
    "chains": 14,
    "dropPct": 43.8,
-   "avg30": 23.47,
+   "avg30": 22.96,
    "kind": "shelf",
    "promoEnds": null,
    "minQty": 1,
@@ -273,8 +273,8 @@
    "branches": 10,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -294,8 +294,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -312,10 +312,10 @@
    "minQty": 1,
    "payTotal": 14.9,
    "maxQty": null,
-   "branches": 30,
+   "branches": 29,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:40"
    }
   },
@@ -336,7 +336,7 @@
    "branches": 12,
    "chainBranches": 14,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "04:10"
    }
   },
@@ -357,8 +357,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -378,8 +378,8 @@
    "branches": 8,
    "chainBranches": 8,
    "file": {
-    "date": "2026-12-24",
-    "time": "00:11"
+    "date": "2026-12-25",
+    "time": "00:12"
    }
   },
   {
@@ -399,8 +399,8 @@
    "branches": 22,
    "chainBranches": 26,
    "file": {
-    "date": "2026-12-24",
-    "time": "00:49"
+    "date": "2026-12-25",
+    "time": "00:51"
    }
   },
   {
@@ -420,7 +420,7 @@
    "branches": 3,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "05:00"
    }
   },
@@ -438,10 +438,10 @@
    "minQty": 2,
    "payTotal": 30,
    "maxQty": null,
-   "branches": 36,
+   "branches": 35,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:40"
    }
   },
@@ -462,8 +462,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -480,10 +480,10 @@
    "minQty": 1,
    "payTotal": 12.9,
    "maxQty": 2,
-   "branches": 33,
+   "branches": 30,
    "chainBranches": 38,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "03:05"
    }
   },
@@ -495,7 +495,7 @@
    "marketMedian": 36.9,
    "chains": 19,
    "dropPct": 40.7,
-   "avg30": 33.57,
+   "avg30": 33.63,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 1,
@@ -504,7 +504,7 @@
    "branches": 19,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "08:01"
    }
   },
@@ -525,29 +525,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
-   }
-  },
-  {
-   "barcode": "7290016682366",
-   "name": "פריניב מיץ תפוחים צלול 100% מיוצר מרכז תפוחי עץ טבעי",
-   "chain": "שוק העיר",
-   "price": 14.9,
-   "marketMedian": 24.9,
-   "chains": 19,
-   "dropPct": 40.2,
-   "avg30": 22.9,
-   "kind": "promo",
-   "promoEnds": "2027-01-02",
-   "minQty": 1,
-   "payTotal": 14.9,
-   "maxQty": null,
-   "branches": 9,
-   "chainBranches": 25,
-   "file": {
-    "date": "2026-12-24",
-    "time": "06:06"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -567,7 +546,7 @@
    "branches": 4,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "05:00"
    }
   },
@@ -588,7 +567,7 @@
    "branches": 5,
    "chainBranches": 6,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:21"
    }
   },
@@ -609,7 +588,7 @@
    "branches": 14,
    "chainBranches": 14,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "04:10"
    }
   },
@@ -630,7 +609,7 @@
    "branches": 5,
    "chainBranches": 6,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "00:21"
    }
   },
@@ -651,8 +630,8 @@
    "branches": 22,
    "chainBranches": 46,
    "file": {
-    "date": "2026-12-24",
-    "time": "01:02"
+    "date": "2026-12-25",
+    "time": "00:52"
    }
   },
   {
@@ -672,8 +651,29 @@
    "branches": 22,
    "chainBranches": 46,
    "file": {
-    "date": "2026-12-24",
-    "time": "01:02"
+    "date": "2026-12-25",
+    "time": "00:52"
+   }
+  },
+  {
+   "barcode": "7290016682366",
+   "name": "פריניב מיץ תפוחים צלול 100% מיוצר מרכז תפוחי עץ טבעי",
+   "chain": "שוק העיר",
+   "price": 14.9,
+   "marketMedian": 23.9,
+   "chains": 19,
+   "dropPct": 37.7,
+   "avg30": 22.9,
+   "kind": "promo",
+   "promoEnds": "2027-01-02",
+   "minQty": 1,
+   "payTotal": 14.9,
+   "maxQty": null,
+   "branches": 10,
+   "chainBranches": 25,
+   "file": {
+    "date": "2026-12-25",
+    "time": "06:06"
    }
   },
   {
@@ -693,7 +693,7 @@
    "branches": 4,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "05:00"
    }
   },
@@ -714,8 +714,8 @@
    "branches": 13,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -735,8 +735,8 @@
    "branches": 13,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -753,11 +753,11 @@
    "minQty": 2,
    "payTotal": 25,
    "maxQty": null,
-   "branches": 11,
+   "branches": 10,
    "chainBranches": 22,
    "file": {
-    "date": "2026-12-24",
-    "time": "06:10"
+    "date": "2026-12-25",
+    "time": "06:11"
    }
   },
   {
@@ -777,50 +777,8 @@
    "branches": 13,
    "chainBranches": 14,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "04:10"
-   }
-  },
-  {
-   "barcode": "4014400901191",
-   "name": "מרסי - בונבוניירת שוקולד 250 גרם כשל\"פ",
-   "chain": "קשת טעמים",
-   "price": 18.9,
-   "marketMedian": 29.9,
-   "chains": 21,
-   "dropPct": 36.8,
-   "avg30": 29.9,
-   "kind": "promo",
-   "promoEnds": "2027-01-02",
-   "minQty": 1,
-   "payTotal": 18.9,
-   "maxQty": null,
-   "branches": 23,
-   "chainBranches": 26,
-   "file": {
-    "date": "2026-12-24",
-    "time": "00:49"
-   }
-  },
-  {
-   "barcode": "7290006983152",
-   "name": "קרוטונים מתובלים למרק אסם 400 גרם",
-   "chain": "קשת טעמים",
-   "price": 12.9,
-   "marketMedian": 20.3,
-   "chains": 25,
-   "dropPct": 36.5,
-   "avg30": 19.9,
-   "kind": "promo",
-   "promoEnds": "2027-01-02",
-   "minQty": 1,
-   "payTotal": 12.9,
-   "maxQty": null,
-   "branches": 21,
-   "chainBranches": 26,
-   "file": {
-    "date": "2026-12-24",
-    "time": "00:49"
    }
   },
   {
@@ -831,7 +789,7 @@
    "marketMedian": 18.9,
    "chains": 21,
    "dropPct": 36.5,
-   "avg30": 14.63,
+   "avg30": 14.87,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 2,
@@ -840,29 +798,8 @@
    "branches": 22,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "08:01"
-   }
-  },
-  {
-   "barcode": "7290000345307",
-   "name": "תה ארל גריי 1.5 גרם 50 שקיקים ויסוצקי",
-   "chain": "קשת טעמים",
-   "price": 17.9,
-   "marketMedian": 28.1,
-   "chains": 25,
-   "dropPct": 36.3,
-   "avg30": 27.9,
-   "kind": "promo",
-   "promoEnds": "2027-01-02",
-   "minQty": 1,
-   "payTotal": 17.9,
-   "maxQty": null,
-   "branches": 23,
-   "chainBranches": 26,
-   "file": {
-    "date": "2026-12-24",
-    "time": "00:49"
    }
   },
   {
@@ -873,7 +810,7 @@
    "marketMedian": 31.2,
    "chains": 24,
    "dropPct": 36.2,
-   "avg30": 22,
+   "avg30": 21.77,
    "kind": "shelf",
    "promoEnds": null,
    "minQty": 1,
@@ -882,7 +819,7 @@
    "branches": 24,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "08:00"
    }
   },
@@ -894,7 +831,7 @@
    "marketMedian": 19.4,
    "chains": 22,
    "dropPct": 35.6,
-   "avg30": 15.43,
+   "avg30": 15.47,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 2,
@@ -903,7 +840,7 @@
    "branches": 19,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "time": "08:01"
    }
   },
@@ -915,7 +852,7 @@
    "marketMedian": 44.9,
    "chains": 14,
    "dropPct": 35.6,
-   "avg30": 35.37,
+   "avg30": 35.6,
    "kind": "promo",
    "promoEnds": "2027-01-31",
    "minQty": 1,
@@ -924,8 +861,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   },
   {
@@ -936,7 +873,7 @@
    "marketMedian": 19.9,
    "chains": 23,
    "dropPct": 35.2,
-   "avg30": 16.87,
+   "avg30": 16.77,
    "kind": "shelf",
    "promoEnds": null,
    "minQty": 1,
@@ -945,8 +882,8 @@
    "branches": 8,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-24",
-    "time": "03:48"
+    "date": "2026-12-25",
+    "time": "04:26"
    }
   }
  ]
