@@ -1,0 +1,16 @@
+:root{--bg:#fbfaf6;--card:#fff;--fg:#1d2420;--dim:#59645e;--line:#dfe3da;--red:#b3261e;--green:#0d5c3f;--wa:#0b7a4b;--soft:#eef2ea;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+a{color:var(--green);text-underline-offset:3px}:focus-visible{outline:3px solid var(--green);outline-offset:2px}[hidden]{display:none!important}
+.skip{position:absolute;right:0;top:-60px}.skip:focus{right:8px;top:8px;background:#fff;padding:8px;z-index:2}
+.wrap,main{max-width:980px;margin:0 auto;padding:0 16px}header{background:var(--green);color:#fff}header .wrap{padding-top:12px;padding-bottom:12px}.brand{color:#fff;font-weight:700;font-size:19px;text-decoration:none}
+nav{border-bottom:1px solid var(--line);background:var(--card)}nav ul{display:flex;gap:4px;overflow-x:auto;list-style:none;margin:0;padding:6px 0}nav a{display:block;white-space:nowrap;padding:9px 14px;border-radius:8px;text-decoration:none;color:var(--fg)}nav a[aria-current]{background:var(--soft);font-weight:700;color:var(--green)}
+h1{font-size:clamp(27px,5vw,38px);line-height:1.2;margin:26px 0 8px;text-wrap:balance}h2{font-size:23px;line-height:1.3;margin:34px 0 12px}h3{font-size:18px;line-height:1.35;margin:0}
+p{margin:0 0 12px}.lead{font-size:18px;color:var(--dim);max-width:44em}.fresh{font-size:15px;color:var(--dim)}.note{background:#fff4d6;border:1px solid #ecd9a0;border-radius:10px;padding:10px 14px}
+.grid{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.deal{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:12px}.deal:target{border-color:var(--green);box-shadow:0 0 0 2px var(--green)}.deal p{margin:0}
+.chain{color:var(--dim);font-size:15px}.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.price b{font-size:29px;line-height:1.1}.price span{font-weight:700;color:var(--red)}
+.cmp,.terms{font-size:15px;color:var(--dim)}.reach{font-size:15px;font-weight:600;background:var(--soft);border-radius:8px;padding:7px 10px}.file{font-size:14px;color:var(--dim)}
+.acts{margin-top:auto;padding-top:6px;display:flex;flex-direction:column;gap:8px}.btn{display:block;text-align:center;padding:12px 16px;border-radius:9px;font-weight:700;text-decoration:none;background:var(--green);color:#fff}.btn.wa{background:var(--wa)}
+.more{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.more a{padding:6px 0}.ended{opacity:.6}.ended-note{color:var(--red);font-weight:700}
+.basket{background:var(--soft);border-radius:14px;padding:20px;margin:32px 0}.basket h2{margin-top:0}.basket .btn{display:inline-block}ul.plain{padding-right:22px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 34px;font-size:15px;color:var(--dim)}

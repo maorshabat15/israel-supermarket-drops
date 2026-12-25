@@ -1,0 +1,18 @@
+{
+  "ksp": { "enabled": true, "label": "KSP", "url": "https://ksp.co.il/web/cat/", "query": "search", "affiliate": "" },
+  "iherb": { "enabled": true, "label": "iHerb", "url": "https://il.iherb.com/search", "query": "kw", "affiliate": "" },
+  "kinds": [
+    { "id": "dishwasher", "match": "מדיח|פיניש|finish", "shops": ["ksp"] },
+    { "id": "laundry", "match": "כביסה|אריאל|פרסיל|אוקסיג|מסיר כתמים|להסרת כתמים", "shops": ["ksp"] },
+    { "id": "diapers", "match": "חיתול|האגיס|פמפרס", "shops": ["ksp"] },
+    { "id": "batteries", "match": "סוללות|סוללה", "shops": ["ksp"] },
+    { "id": "toothpaste", "match": "משחת שיניים|משחות שיניים", "shops": ["ksp", "iherb"], "english": "toothpaste" },
+    { "id": "toothbrush", "match": "מברש(?:ת|ות) שיניים", "shops": ["ksp", "iherb"], "english": "toothbrush" },
+    { "id": "hairmask", "match": "מסכ(?:ת|ה).*שיער|מסיכת.*שיער", "shops": ["ksp", "iherb"], "english": "hair mask" },
+    { "id": "shampoo", "match": "שמפו", "shops": ["ksp", "iherb"], "english": "shampoo" },
+    { "id": "conditioner", "match": "מרכך שיער|מרכך לשיער", "shops": ["ksp", "iherb"], "english": "hair conditioner" },
+    { "id": "deodorant", "match": "דאודורנט|דיאודורנט", "shops": ["ksp", "iherb"], "english": "deodorant" },
+    { "id": "bodywash", "match": "תחליב רחצה|סבון גוף|ג'ל רחצה|אל סבון", "shops": ["ksp", "iherb"], "english": "body wash" },
+    { "id": "supplements", "match": "ויטמין|אומגה ?3|פרוביוטיק|מגנזיום", "shops": ["iherb"], "english": "vitamins" }
+  ]
+}
