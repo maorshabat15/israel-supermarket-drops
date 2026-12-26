@@ -1,8 +1,8 @@
 {
- "dataDate": "2026-12-25",
- "checkedAt": "2026-12-25T07:25:33.749Z",
+ "dataDate": "2026-12-26",
+ "checkedAt": "2026-12-26T07:25:25.330Z",
  "chainsChecked": 25,
- "productsChecked": 16384,
+ "productsChecked": 16442,
  "drops": [
   {
    "barcode": "8718951603424",
@@ -18,10 +18,10 @@
    "minQty": 2,
    "payTotal": 26,
    "maxQty": null,
-   "branches": 31,
+   "branches": 32,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:40"
    }
   },
@@ -42,7 +42,7 @@
    "branches": 21,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:40"
    }
   },
@@ -63,29 +63,8 @@
    "branches": 25,
    "chainBranches": 54,
    "file": {
-    "date": "2026-12-25",
-    "time": "00:40"
-   }
-  },
-  {
-   "barcode": "5063270104224",
-   "name": "תה ליפטון ירוק קלאסי 100 יח' 130 גרם",
-   "chain": "חצי חינם",
-   "price": 12.9,
-   "marketMedian": 25.9,
-   "chains": 19,
-   "dropPct": 50.2,
-   "avg30": 22.9,
-   "kind": "promo",
-   "promoEnds": "2026-12-27",
-   "minQty": 1,
-   "payTotal": 12.9,
-   "maxQty": null,
-   "branches": 12,
-   "chainBranches": 13,
-   "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "01:22"
    }
   },
   {
@@ -105,19 +84,19 @@
    "branches": 4,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "05:00"
    }
   },
   {
    "barcode": "4820077161918",
-   "name": "גלידת שמנת משובחת MACARON וניל & קרמל מלוח 240 גרם",
+   "name": "גלידת שמנת מקרון וניל וקרמל מלוח דליס 60 גרם 4 יח' - (קפוא)",
    "chain": "קרפור",
    "price": 17.9,
    "marketMedian": 34.9,
    "chains": 14,
    "dropPct": 48.7,
-   "avg30": 35.37,
+   "avg30": 35.38,
    "kind": "promo",
    "promoEnds": "2027-01-01",
    "minQty": 1,
@@ -126,19 +105,61 @@
    "branches": 73,
    "chainBranches": 146,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "08:00"
    }
   },
   {
-   "barcode": "7290101869726",
-   "name": "ג'ל מרוכז למדיח הכל ב-1 פיניש 1 ליטר",
+   "barcode": "5063270104224",
+   "name": "תה ליפטון ירוק קלאסי 100 יח' 130 גרם",
+   "chain": "חצי חינם",
+   "price": 12.9,
+   "marketMedian": 24.9,
+   "chains": 19,
+   "dropPct": 48.2,
+   "avg30": 23.23,
+   "kind": "promo",
+   "promoEnds": "2026-12-27",
+   "minQty": 1,
+   "payTotal": 12.9,
+   "maxQty": null,
+   "branches": 12,
+   "chainBranches": 13,
+   "file": {
+    "date": "2026-12-26",
+    "time": "04:14"
+   }
+  },
+  {
+   "barcode": "8076809523714",
+   "name": "ברילה פסטה טליאטלה 500 גרם",
+   "chain": "יוחננוף",
+   "price": 14.9,
+   "marketMedian": 28.4,
+   "chains": 20,
+   "dropPct": 47.5,
+   "avg30": 19.9,
+   "kind": "promo",
+   "promoEnds": "2027-01-02",
+   "minQty": 1,
+   "payTotal": 14.9,
+   "maxQty": null,
+   "branches": 18,
+   "chainBranches": 47,
+   "file": {
+    "date": "2026-12-26",
+    "time": "00:40"
+   }
+  },
+  {
+   "barcode": "7290101869733",
+   "name": "פיניש ג'יל פאוור 1ליטר בניחוח לימון אריזת חיסכון",
    "chain": "אושר עד",
    "price": 23.9,
    "marketMedian": 44.9,
-   "chains": 22,
+   "chains": 23,
    "dropPct": 46.8,
-   "avg30": 33.2,
+   "avg30": 33.1,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 1,
@@ -147,7 +168,7 @@
    "branches": 12,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "08:01"
    }
   },
@@ -159,7 +180,7 @@
    "marketMedian": 36.9,
    "chains": 20,
    "dropPct": 46.1,
-   "avg30": 33.63,
+   "avg30": 33.7,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 1,
@@ -168,7 +189,7 @@
    "branches": 9,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "08:01"
    }
   },
@@ -187,9 +208,9 @@
    "payTotal": 10.9,
    "maxQty": null,
    "branches": 25,
-   "chainBranches": 34,
+   "chainBranches": 33,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "04:07"
    }
   },
@@ -210,29 +231,8 @@
    "branches": 11,
    "chainBranches": 25,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "06:06"
-   }
-  },
-  {
-   "barcode": "4015100813272",
-   "name": "גליס מסכת לחות לשיער 400 מ\"ל",
-   "chain": "חצי חינם",
-   "price": 25,
-   "marketMedian": 44.9,
-   "chains": 9,
-   "dropPct": 44.3,
-   "avg30": 37.57,
-   "kind": "promo",
-   "promoEnds": "2027-01-03",
-   "minQty": 2,
-   "payTotal": 50,
-   "maxQty": null,
-   "branches": 12,
-   "chainBranches": 13,
-   "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
    }
   },
   {
@@ -249,10 +249,10 @@
    "minQty": 2,
    "payTotal": 28,
    "maxQty": null,
-   "branches": 42,
+   "branches": 43,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:40"
    }
   },
@@ -264,7 +264,7 @@
    "marketMedian": 35.4,
    "chains": 14,
    "dropPct": 43.8,
-   "avg30": 22.96,
+   "avg30": 22.45,
    "kind": "shelf",
    "promoEnds": null,
    "minQty": 1,
@@ -273,8 +273,8 @@
    "branches": 10,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "04:14"
    }
   },
   {
@@ -294,8 +294,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "04:14"
    }
   },
   {
@@ -312,10 +312,10 @@
    "minQty": 1,
    "payTotal": 14.9,
    "maxQty": null,
-   "branches": 29,
+   "branches": 30,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:40"
    }
   },
@@ -336,8 +336,8 @@
    "branches": 12,
    "chainBranches": 14,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:10"
+    "date": "2026-12-26",
+    "time": "04:11"
    }
   },
   {
@@ -357,8 +357,29 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "04:14"
+   }
+  },
+  {
+   "barcode": "3574661485218",
+   "name": "או בה - פרו קומפורט טמפונים ללא מוליך נורמל 32 יח'",
+   "chain": "חט כהן",
+   "price": 14.9,
+   "marketMedian": 26.15,
+   "chains": 14,
+   "dropPct": 43,
+   "avg30": 25.9,
+   "kind": "promo",
+   "promoEnds": "2027-01-02",
+   "minQty": 1,
+   "payTotal": 14.9,
+   "maxQty": null,
+   "branches": 3,
+   "chainBranches": 5,
+   "file": {
+    "date": "2026-12-26",
+    "time": "05:00"
    }
   },
   {
@@ -378,7 +399,7 @@
    "branches": 8,
    "chainBranches": 8,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:12"
    }
   },
@@ -399,29 +420,8 @@
    "branches": 22,
    "chainBranches": 26,
    "file": {
-    "date": "2026-12-25",
-    "time": "00:51"
-   }
-  },
-  {
-   "barcode": "3574660089547",
-   "name": "או בה - קלאסי טמפונים ללא מוליך נורמל 32 יח'",
-   "chain": "חט כהן",
-   "price": 14.9,
-   "marketMedian": 25.9,
-   "chains": 22,
-   "dropPct": 42.5,
-   "avg30": 25.9,
-   "kind": "promo",
-   "promoEnds": "2027-01-02",
-   "minQty": 1,
-   "payTotal": 14.9,
-   "maxQty": null,
-   "branches": 3,
-   "chainBranches": 5,
-   "file": {
-    "date": "2026-12-25",
-    "time": "05:00"
+    "date": "2026-12-26",
+    "time": "00:15"
    }
   },
   {
@@ -438,10 +438,10 @@
    "minQty": 2,
    "payTotal": 30,
    "maxQty": null,
-   "branches": 35,
+   "branches": 36,
    "chainBranches": 47,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:40"
    }
   },
@@ -462,8 +462,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "04:14"
    }
   },
   {
@@ -483,7 +483,7 @@
    "branches": 30,
    "chainBranches": 38,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "03:05"
    }
   },
@@ -495,7 +495,7 @@
    "marketMedian": 36.9,
    "chains": 19,
    "dropPct": 40.7,
-   "avg30": 33.63,
+   "avg30": 33.7,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 1,
@@ -504,29 +504,8 @@
    "branches": 19,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "08:01"
-   }
-  },
-  {
-   "barcode": "7290117388099",
-   "name": "בלונס בייבי רפידות הנקה חד פעמיות L, 50 יחידות",
-   "chain": "חצי חינם",
-   "price": 14.9,
-   "marketMedian": 25.05,
-   "chains": 16,
-   "dropPct": 40.5,
-   "avg30": 21.42,
-   "kind": "promo",
-   "promoEnds": "2027-01-03",
-   "minQty": 1,
-   "payTotal": 14.9,
-   "maxQty": null,
-   "branches": 12,
-   "chainBranches": 13,
-   "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
    }
   },
   {
@@ -546,7 +525,7 @@
    "branches": 4,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "05:00"
    }
   },
@@ -567,7 +546,7 @@
    "branches": 5,
    "chainBranches": 6,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:21"
    }
   },
@@ -588,8 +567,8 @@
    "branches": 14,
    "chainBranches": 14,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:10"
+    "date": "2026-12-26",
+    "time": "04:11"
    }
   },
   {
@@ -609,7 +588,7 @@
    "branches": 5,
    "chainBranches": 6,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:21"
    }
   },
@@ -619,7 +598,7 @@
    "chain": "פרש מרקט וסופר דוש",
    "price": 11,
    "marketMedian": 17.9,
-   "chains": 14,
+   "chains": 15,
    "dropPct": 38.5,
    "avg30": 19.9,
    "kind": "promo",
@@ -630,7 +609,7 @@
    "branches": 22,
    "chainBranches": 46,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:52"
    }
   },
@@ -651,7 +630,7 @@
    "branches": 22,
    "chainBranches": 46,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "00:52"
    }
   },
@@ -661,7 +640,7 @@
    "chain": "שוק העיר",
    "price": 14.9,
    "marketMedian": 23.9,
-   "chains": 19,
+   "chains": 20,
    "dropPct": 37.7,
    "avg30": 22.9,
    "kind": "promo",
@@ -669,10 +648,10 @@
    "minQty": 1,
    "payTotal": 14.9,
    "maxQty": null,
-   "branches": 10,
+   "branches": 11,
    "chainBranches": 25,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "06:06"
    }
   },
@@ -693,7 +672,7 @@
    "branches": 4,
    "chainBranches": 5,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "05:00"
    }
   },
@@ -714,8 +693,8 @@
    "branches": 13,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "04:14"
    }
   },
   {
@@ -735,29 +714,8 @@
    "branches": 13,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
-   }
-  },
-  {
-   "barcode": "7290020651341",
-   "name": "בורקס תפוח אדמה קפוא צנעני 800 גרם",
-   "chain": "שפע ברכת השם",
-   "price": 12.5,
-   "marketMedian": 19.9,
-   "chains": 8,
-   "dropPct": 37.2,
-   "avg30": 19.9,
-   "kind": "promo",
-   "promoEnds": "2026-12-26",
-   "minQty": 2,
-   "payTotal": 25,
-   "maxQty": null,
-   "branches": 10,
-   "chainBranches": 22,
-   "file": {
-    "date": "2026-12-25",
-    "time": "06:11"
+    "date": "2026-12-26",
+    "time": "04:14"
    }
   },
   {
@@ -777,29 +735,8 @@
    "branches": 13,
    "chainBranches": 14,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:10"
-   }
-  },
-  {
-   "barcode": "7290111348280",
-   "name": "קוטקס - תחבושות לילה אקסטרה פרוטקט 14 יח'",
-   "chain": "אושר עד",
-   "price": 12,
-   "marketMedian": 18.9,
-   "chains": 21,
-   "dropPct": 36.5,
-   "avg30": 14.87,
-   "kind": "promo",
-   "promoEnds": "2027-01-02",
-   "minQty": 2,
-   "payTotal": 24,
-   "maxQty": null,
-   "branches": 22,
-   "chainBranches": 24,
-   "file": {
-    "date": "2026-12-25",
-    "time": "08:01"
+    "date": "2026-12-26",
+    "time": "04:11"
    }
   },
   {
@@ -810,7 +747,7 @@
    "marketMedian": 31.2,
    "chains": 24,
    "dropPct": 36.2,
-   "avg30": 21.77,
+   "avg30": 21.53,
    "kind": "shelf",
    "promoEnds": null,
    "minQty": 1,
@@ -819,7 +756,7 @@
    "branches": 24,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "08:00"
    }
   },
@@ -831,7 +768,7 @@
    "marketMedian": 19.4,
    "chains": 22,
    "dropPct": 35.6,
-   "avg30": 15.47,
+   "avg30": 15.5,
    "kind": "promo",
    "promoEnds": "2027-01-02",
    "minQty": 2,
@@ -840,7 +777,7 @@
    "branches": 19,
    "chainBranches": 24,
    "file": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "08:01"
    }
   },
@@ -852,7 +789,7 @@
    "marketMedian": 44.9,
    "chains": 14,
    "dropPct": 35.6,
-   "avg30": 35.6,
+   "avg30": 35.83,
    "kind": "promo",
    "promoEnds": "2027-01-31",
    "minQty": 1,
@@ -861,29 +798,8 @@
    "branches": 12,
    "chainBranches": 13,
    "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
-   }
-  },
-  {
-   "barcode": "7290119382132",
-   "name": "עגבניות חתוכות דק פולפה יד מרדכי - מארז שלישייה",
-   "chain": "חצי חינם",
-   "price": 12.9,
-   "marketMedian": 19.9,
-   "chains": 23,
-   "dropPct": 35.2,
-   "avg30": 16.77,
-   "kind": "shelf",
-   "promoEnds": null,
-   "minQty": 1,
-   "payTotal": 12.9,
-   "maxQty": null,
-   "branches": 8,
-   "chainBranches": 13,
-   "file": {
-    "date": "2026-12-25",
-    "time": "04:26"
+    "date": "2026-12-26",
+    "time": "04:14"
    }
   }
  ]
